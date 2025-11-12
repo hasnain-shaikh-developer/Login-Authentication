@@ -1,0 +1,157 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.register-container {
+  width: 100%;
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  background-color: #fdfdfd;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+.register-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 24px;
+  color: #222;
+}
+
+.register-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.register-container input {
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+}
+
+.register-container input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+  outline: none;
+}
+
+.register-container button {
+  padding: 12px 0;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.register-container button:hover {
+  background-color: #0056b3;
+}
+
+.register-container .error {
+  color: #d10000;
+  font-size: 13px;
+  text-align: center;
+}
+
+@media screen and (max-width: 600px) {
+  .register-container {
+    margin: 40px 20px;
+    padding: 30px 20px;
+  }
+
+  .register-container h2 {
+    font-size: 20px;
+  }
+
+  .register-container button {
+    font-size: 15px;
+  }
+}
+
+
+.login-container {
+  width: 100%;
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  background-color: #fdfdfd;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 24px;
+  color: #222;
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login-container input {
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+}
+
+.login-container input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+  outline: none;
+}
+
+.login-container button {
+  padding: 12px 0;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.login-container button:hover {
+  background-color: #0056b3;
+}
+
+.login-container .error {
+  color: #d10000;
+  font-size: 13px;
+  text-align: center;
+}
+
+@media screen and (max-width: 600px) {
+  .login-container {
+    margin: 40px 20px;
+    padding: 30px 20px;
+  }
+
+  .login-container h2 {
+    font-size: 20px;
+  }
+
+  .login-container button {
+    font-size: 15px;
+  }
+}
